@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my hobbies</title>
+  </head>
+  <body>
+    <h3>My hobbies</h3>
+
+    <ol>
+      <li>i like learning new things</li>
+      <li>i like buying myself new things</li>
+    </ol>
+    <h3>Add your hobbies</h3>
+    <form
+      action="mailto:eroisiuwa12@gmail.com"
+      method="post"
+      enctype="text/plain"
+    >
+      <!--enctype:
+      The enctype attribute in HTML specifies how form data should be encoded when it is sent to the server.
+      When a user submits a form, the browser sends the form data to the server.
+enctype tells the browser what format to use when sending that data.-->
+
+      <!--action
+The URL that processes the form submission. so when we click submit it returns
+to the index.html
+<form action="index.html" method="post">
+
+-->
+      <label>Username</label>
+      <input type="text" name="yourName" id="" /><br />
+      <!--
+      name:
+      The name attribute in HTML is used to identify form data when it is sent to the server.
+In simple terms, the name is the label the server uses to recognize the value the user entered.
+      -->
+      <label>enter your email:</label>
+      <input type="email" name="yourEmail" id="" /><br />
+      <label>Enter your hobby</label><br />
+      <textarea name="yourMessage" id="" rows="10" cols="30"></textarea><br />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
